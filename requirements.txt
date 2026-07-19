@@ -1,0 +1,18 @@
+# Core LangChain
+langchain>=1.3
+langchain-community>=0.3
+langchain-text-splitters>=1.1
+langchain-core>=0.3
+
+# Vector store
+chromadb>=0.5
+
+# Embeddings (local, no API key needed)
+sentence-transformers>=2.7
+
+# PDF loading
+pypdf>=4.0
+
+# Optional: only needed if you want OpenAI-generated answers
+# (the chatbot falls back to a context-only mode without this)
+langchain-openai>=0.2

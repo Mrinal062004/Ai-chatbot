@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+Chatbot/
+Chatbot_env/
+
+# Project data / generated
+chroma_db/
+logs/*.log
+data/*.pdf
+data/*.txt
+!data/README.md
+
+# Env vars
+.env
